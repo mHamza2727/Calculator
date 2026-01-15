@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="calculator">
+
+    <!-- EXTRA RESULT SCREEN -->
+    <div class="previous-display" id="result"></div>
+    <div class="display" id="input">0</div>
+
+    <div class="buttons">
+      <button class="btn" onClick="editscreen('C')">AC</button>
+      <button class="btn" onClick="editscreen('del')">DEL</button>
+      <button class="btn" onClick="editscreen('%')">%</button>
+      <button class="btn orange" onClick="editscreen('*')">×</button>
+      
+      <button class="btn" onClick="editscreen(7)">7</button>
+      <button class="btn" onClick="editscreen(8)">8</button>
+      <button class="btn" onClick="editscreen(9)">9</button>
+      <button class="btn orange" onClick="editscreen('-')">−</button>
+      
+      <button class="btn" onClick="editscreen(4)">4</button>
+      <button class="btn" onClick="editscreen(5)">5</button>
+      <button class="btn" onClick="editscreen(6)">6</button>
+      <button class="btn orange" onClick="editscreen('/')">÷</button>
+      
+      <button class="btn" onClick="editscreen(1)">1</button>
+      <button class="btn" onClick="editscreen(3)">3</button>
+      <button class="btn" onClick="editscreen(2)">2</button>
+      <button class="btn orange" onClick="editscreen('+')">+</button>
+
+      <button class="btn dark zero" onClick="editscreen(0)">0</button>
+      <button class="btn" onClick="editscreen('.')">.</button>
+      <button class="btn orange" onClick="calculator()" >=</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
